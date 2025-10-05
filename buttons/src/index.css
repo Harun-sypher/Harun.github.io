@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Bitcount+Prop+Single+Ink:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  font-family: Alan sans;
+  color: white;
+  background: black;
+}
+button{
+  font-family: bitcount prop single ink;
+  background: #333;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  height: 40px;
+}
+button:hover{
+  background: cyan;
+}
+input{
+  height: 30px;
+  margin-right: 5px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}

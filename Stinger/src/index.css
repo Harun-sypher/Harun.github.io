@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Silkscreen:wght@400;700&display=swap');
+
+body{
+  background: rgb(25, 22, 22);
+  font-family: doto;
+  color: white;
+}
+
+.navbar{
+  display: flex;
+  border-bottom: 1px solid #01ffd0;
+  justify-content: center;
+  align-items: center;
+}
+.navbar ul{
+  display: flex;
+  gap: 70px; 
+  list-style-type: none;
+  
+}
+.navbar a{
+  text-decoration: none;
+  color: #01ffd0;
+}
+
+.heading{
+  text-align: center;
+}
+.intro{
+  text-align: center;
+}
+
+button{
+  width: 100px;
+  height: 30px;
+  background: #2e7252;
+  font-family: doto;
+  color: white;
+  font-weight: bold;
+  border: 1px solid transparent;
+  margin-right: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover{
+  background: transparent;
+  border: 2px solid #01ffd0;
+}

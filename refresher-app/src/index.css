@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+  font-family: alan sans;
+}
+div > button{
+  font-family: alan sans;
+  width: 100px;
+  height: 50px;
+  background-color: #333;
+  color: white;
+  border: 1px solid;
+  border-radius: 10px;
+}
+
+.myBox{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
